@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/edge-ts-bot-ua-classifier",
+  "version": "1.0.0",
+  "description": "Zero-dependency crawler, AI training scraper, and headless browser User-Agent classifier.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
